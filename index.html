@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>python-by-kelsoncm — Bibliotecas & Ferramentas Python</title>
+  <meta name="description" content="Hub de projetos open source da organização python-by-kelsoncm: bibliotecas utilitárias Python (sc4net, sc4py) e ferramentas de qualidade para CI/pre-commit (pytest-coverage-gate)." />
+  <meta property="og:title" content="python-by-kelsoncm — Bibliotecas & Ferramentas Python" />
+  <meta property="og:description" content="Bibliotecas utilitárias Python e ferramentas de qualidade de código, sem dependências externas quando possível." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://python-by-kelsoncm.github.io" />
+
+  <!-- Typography: Fontshare (Satoshi + Cabinet Grotesk) -->
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&f[]=cabinet-grotesk@700,800&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+  <!-- Favicon -->
+  <link rel="icon" href="img/logo.png" type="image/png" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="img/logo.png" alt="python-by-kelsoncm" class="brand-logo" />
+        <span>python-by-kelsoncm</span>
+        <span class="brand-badge">Org</span>
+      </a>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggleBtn" aria-label="Alternar Tema">
+          <i data-lucide="sun" id="themeIcon"></i>
+          <span id="themeLabel">Claro</span>
+        </button>
+        <a href="https://github.com/python-by-kelsoncm" target="_blank" rel="noopener" class="btn-secondary">
+          <i data-lucide="github"></i> GitHub Org
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <img src="img/logo.png" alt="python-by-kelsoncm" class="hero-logo" />
+      <div class="hero-pill">
+        <i data-lucide="sparkles"></i> Ecossistema Open Source Python
+      </div>
+      <h1 class="hero-title">Bibliotecas & Ferramentas Python</h1>
+      <p class="hero-subtitle">
+        Bibliotecas utilitárias em Python puro (sem dependências externas quando possível) e ferramentas de qualidade de código para pipelines de CI e hooks de pre-commit.
+      </p>
+
+      <!-- SEARCH BAR -->
+      <div class="search-box">
+        <i data-lucide="search"></i>
+        <input type="text" id="searchInput" class="search-input" placeholder="Buscar biblioteca por nome, tecnologia ou funcionalidade..." aria-label="Buscar biblioteca" />
+      </div>
+    </section>
+
+    <!-- SEÇÃO 1: BIBLIOTECAS & FERRAMENTAS -->
+    <section class="category-section" id="libraries">
+      <div class="section-intro">
+        <div class="section-badge"><i data-lucide="package"></i> Bibliotecas & Ferramentas</div>
+        <h2 class="section-title">🐍 Bibliotecas & Ferramentas Python</h2>
+        <p class="section-desc">
+          Pacotes publicados no PyPI, com documentação via Sphinx e cobertura de testes monitorada em CI.
+        </p>
+      </div>
+
+      <div class="section-grid">
+        <!-- 1. SC4NET -->
+        <article class="repo-card" data-search="python-sc4net sc4net rede http ftp download json zip">
+          <div>
+            <div class="card-header">
+              <div class="card-title-group">
+                <span class="card-icon">🌐</span>
+                <h3 class="card-title">sc4net</h3>
+              </div>
+            </div>
+            <p class="card-desc">
+              Helpers de rede para downloads HTTP(S) e FTP, com leitores de conveniência para JSON e ZIP. Construído inteiramente sobre a stdlib do Python — sem dependências de runtime.
+            </p>
+            <div class="card-tags">
+              <span class="tag">HTTP/FTP</span>
+              <span class="tag">Zero deps</span>
+              <span class="tag">PyPI</span>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <a href="https://github.com/python-by-kelsoncm/python-sc4net" target="_blank" rel="noopener" class="repo-link">
+              GitHub <i data-lucide="external-link"></i>
+            </a>
+            <a href="https://python-by-kelsoncm.github.io/python-sc4net/" target="_blank" rel="noopener" class="docs-link">
+              Documentação <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- 2. SC4PY -->
+        <article class="repo-card" data-search="python-sc4py sc4py utilitarios datetime env klass masks number str zip cpf cnpj">
+          <div>
+            <div class="card-header">
+              <div class="card-title-group">
+                <span class="card-icon">🐍</span>
+                <h3 class="card-title">sc4py</h3>
+              </div>
+            </div>
+            <p class="card-desc">
+              Utilitários gerais Python: data/hora, leitura de variáveis de ambiente tipadas, instanciação dinâmica de classes, porcentagens, parsing de booleanos, ZIP em memória e máscaras/validação de CPF/CNPJ.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Utilities</span>
+              <span class="tag">Masks</span>
+              <span class="tag">PyPI</span>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <a href="https://github.com/python-by-kelsoncm/python-sc4py" target="_blank" rel="noopener" class="repo-link">
+              GitHub <i data-lucide="external-link"></i>
+            </a>
+            <a href="https://python-by-kelsoncm.github.io/python-sc4py/" target="_blank" rel="noopener" class="docs-link">
+              Documentação <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- 3. PYTEST-COVERAGE-GATE -->
+        <article class="repo-card" data-search="pytest-coverage-gate coverage gate pre-commit qualidade cobertura testes baseline">
+          <div>
+            <div class="card-header">
+              <div class="card-title-group">
+                <span class="card-icon">✅</span>
+                <h3 class="card-title">pytest-coverage-gate</h3>
+              </div>
+            </div>
+            <p class="card-desc">
+              Hook de pre-commit que impõe um gate de qualidade de cobertura: compara <code>coverage.xml</code> contra uma baseline, bloqueia regressões e atualiza a baseline automaticamente quando a cobertura melhora.
+            </p>
+            <div class="card-tags">
+              <span class="tag">pre-commit</span>
+              <span class="tag">Coverage</span>
+              <span class="tag">PyPI</span>
+            </div>
+          </div>
+          <div class="card-bottom">
+            <a href="https://github.com/python-by-kelsoncm/pytest-coverage-gate" target="_blank" rel="noopener" class="repo-link">
+              GitHub <i data-lucide="external-link"></i>
+            </a>
+            <a href="https://python-by-kelsoncm.github.io/pytest-coverage-gate/" target="_blank" rel="noopener" class="docs-link">
+              Documentação <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© python-by-kelsoncm — Licença MIT. Desenvolvido para a comunidade Python.</p>
+      <p style="margin-top: 0.5rem;">
+        <a href="https://github.com/python-by-kelsoncm" target="_blank" rel="noopener">Organização no GitHub</a> &bull;
+        <a href="https://github.com/kelsoncm" target="_blank" rel="noopener">@kelsoncm</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
